@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Audio studio",
+    "description": "Measure, edit, tag and mix audio locally with ffmpeg — plus a small built-in synth for dizi, suona and other voices.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: audio-studio
+      name: dsh-audio-studio
+      config: {}

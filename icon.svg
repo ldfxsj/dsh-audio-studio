@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Audio studio">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#1f6feb"/>
+  <path d="M25 44.5a5.2 5.2 0 1 1-5.2-5.2c.6 0 1.2.1 1.7.3V22.4l20-4.1v18.9a5.2 5.2 0 1 1-5.2-5.2c.6 0 1.2.1 1.7.3V26.6l-11.3 2.3v15.6z" fill="#ffffff"/>
+  <rect x="12" y="50" width="8" height="2.4" rx="1.2" fill="#ffffff" opacity="0.55"/>
+  <rect x="24" y="50" width="12" height="2.4" rx="1.2" fill="#ffffff" opacity="0.75"/>
+  <rect x="40" y="50" width="12" height="2.4" rx="1.2" fill="#ffffff" opacity="0.45"/>
+</svg>

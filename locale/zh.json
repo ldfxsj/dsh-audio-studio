@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "音频工作台",
+    "description": "在本地用 ffmpeg 测量、编辑、打标签与混音；内置一组合成音色（笛子、唢呐等）可以直接叠进工程。",
+    "detail": "docs/DETAIL.md"
+  }
+}

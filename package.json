@@ -1,0 +1,61 @@
+{
+  "name": "dsh-audio-studio",
+  "version": "0.12.3",
+  "private": true,
+  "type": "module",
+  "description": "Audio workbench for DSH: measure, edit, tag and mix audio with ffmpeg, a small built-in synth for instruments, and a right-sidebar analysis panel.",
+  "license": "MIT",
+  "author": "liushijie",
+  "keywords": [
+    "dsh",
+    "dsh-bundle",
+    "audio",
+    "ffmpeg",
+    "loudness"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ldfxsj/dsh-audio-studio.git"
+  },
+  "homepage": "https://github.com/ldfxsj/dsh-audio-studio#readme",
+  "bugs": {
+    "url": "https://github.com/ldfxsj/dsh-audio-studio/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test test/units.test.mjs test/ffmpeg.test.mjs test/audio-ui.test.mjs test/adjust.test.mjs test/panel.test.mjs test/panel-remove.test.mjs test/cut.test.mjs test/store.test.mjs test/export.test.mjs test/compare.test.mjs test/duck.test.mjs test/actions.test.mjs"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.19.0"
+  }
+}
