@@ -1,7 +1,6 @@
 {
   "name": "dsh-audio-studio",
-  "version": "0.12.3",
-  "private": true,
+  "version": "0.12.4",
   "type": "module",
   "description": "Audio workbench for DSH: measure, edit, tag and mix audio with ffmpeg, a small built-in synth for instruments, and a right-sidebar analysis panel.",
   "license": "MIT",
